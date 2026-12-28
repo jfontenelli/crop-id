@@ -1,0 +1,4 @@
+CLAUDE.md
+__pycache__/
+.venv/
+resultados/ciclos_auto_piloto.csv
